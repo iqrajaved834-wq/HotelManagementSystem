@@ -1,0 +1,13 @@
+# Visual Studio temporary files
+.vs/
+
+# Local database credentials
+includes/db.php
+db.php
+
+# Environment files
+.env
+
+# Operating system files
+Thumbs.db
+.DS_Store
