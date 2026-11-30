@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Event Reservation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="logo">ER</div>
+                <h2>EventReserve</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav class="navigation">
+
+                <a href="#rooms" class="nav-link active">
+                    <span class="nav-icon">▦</span>
+                    Rooms
+                </a>
+
+                <a href="#packages" class="nav-link">
+                    <span class="nav-icon">◇</span>
+                    Packages
+                </a>
+
+                <a href="#booking" class="nav-link">
+                    <span class="nav-icon">▤</span>
+                    Booking
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="{{ url_for('logout') }}" class="logout-link">
+                    <span class="nav-icon">↪</span>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="top-header">
+
+                <div>
+                    <p class="header-label">CUSTOMER PORTAL</p>
+                    <h1>Dashboard</h1>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">U</div>
+
+                    <div class="user-info">
+                        <h4>{{ session.get('user_name', 'User') }}</h4>
+                        <p>Customer</p>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div class="welcome-content">
+                    <p>WELCOME TO EVENT RESERVATION SYSTEM</p>
+
+                    <h2>Manage Your Reservations</h2>
+
+                    <span>
+                        Explore rooms, discover packages and manage
+                        all your bookings in one place.
+                    </span>
+                </div>
+
+            </section>
+
+
+            <!-- Rooms Section -->
+            <section class="dashboard-section" id="rooms">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Rooms</h2>
+                        <p>Explore our available rooms.</p>
+                    </div>
+
+                    <a href="#rooms" class="view-link">View Rooms</a>
+                </div>
+
+                <div class="content-card">
+
+                    <div class="card-icon">▦</div>
+
+                    <div class="card-content">
+                        <h3>Room Reservations</h3>
+
+                        <p>
+                            Browse available rooms and choose
+                            the room that suits your needs.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Packages Section -->
+            <section class="dashboard-section" id="packages">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Packages</h2>
+                        <p>Discover our available packages.</p>
+                    </div>
+
+                    <a href="#packages" class="view-link">View Packages</a>
+                </div>
+
+                <div class="content-card">
+
+                    <div class="card-icon">◇</div>
+
+                    <div class="card-content">
+                        <h3>Available Packages</h3>
+
+                        <p>
+                            Explore different packages and
+                            select the one that matches your event.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Booking Section -->
+            <section class="dashboard-section" id="booking">
+
+                <div class="section-header">
+                    <div>
+                        <h2>My Bookings</h2>
+                        <p>View and manage your reservations.</p>
+                    </div>
+
+                    <a href="#booking" class="view-link">View Bookings</a>
+                </div>
+
+                <div class="content-card">
+
+                    <div class="card-icon">▤</div>
+
+                    <div class="card-content">
+                        <h3>My Reservations</h3>
+
+                        <p>
+                            Your booking details and reservation
+                            status will be displayed here.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
